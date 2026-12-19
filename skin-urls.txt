@@ -63,6 +63,13 @@ Author: Hickskun
 Model: Alex (Humanoid Slim)
 https://raw.githubusercontent.com/wallis333/Cobblia-EasyNPC-Repo/main/skins/resourcepack/cobblemon/trainers/black_belt.png
 
+Boarder
+File: skins/resourcepack/cobblemon/trainers/boarder.png
+Male - Adult - Boarder
+Author: theduckonquack5
+Model: Alex (Humanoid Slim)
+https://raw.githubusercontent.com/wallis333/Cobblia-EasyNPC-Repo/main/skins/resourcepack/cobblemon/trainers/boarder.png
+
 Bug catcher
 File: skins/resourcepack/cobblemon/trainers/bug_catcher.png
 Male - Young - Bug catcher
@@ -308,6 +315,27 @@ Male - Adult - Scientist
 Author: Hickskun
 Model: Alex (Humanoid Slim)
 https://raw.githubusercontent.com/wallis333/Cobblia-EasyNPC-Repo/main/skins/resourcepack/cobblemon/trainers/scientist_m.png
+
+Skier
+File: skins/resourcepack/cobblemon/trainers/skier.png
+Female - Adult - Skier
+Author: theduckonquack5
+Model: Alex (Humanoid Slim)
+https://raw.githubusercontent.com/wallis333/Cobblia-EasyNPC-Repo/main/skins/resourcepack/cobblemon/trainers/skier.png
+
+Sno Park Boy
+File: skins/resourcepack/cobblemon/trainers/sno_park_m.png
+Male - Young - Sno Park trainer
+Author: theduckonquack5
+Model: Alex (Humanoid Slim)
+https://raw.githubusercontent.com/wallis333/Cobblia-EasyNPC-Repo/main/skins/resourcepack/cobblemon/trainers/sno_park_m.png
+
+Sno Park Girl
+File: skins/resourcepack/cobblemon/trainers/sno_park_f.png
+Female - Young - Sno Park trainer
+Author: theduckonquack5
+Model: Alex (Humanoid Slim)
+https://raw.githubusercontent.com/wallis333/Cobblia-EasyNPC-Repo/main/skins/resourcepack/cobblemon/trainers/sno_park_f.png
 
 Sootgear gym trainer
 File: skins/resourcepack/cobblemon/trainers/sootgear_gym_trainer.png

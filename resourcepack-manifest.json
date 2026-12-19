@@ -1,11 +1,11 @@
 {
   "title": "Selected Cobblia resource pack NPC textures",
-  "png_count": 57,
-  "npc_texture_count": 57,
+  "png_count": 61,
+  "npc_texture_count": 61,
   "object_texture_count": 0,
   "authors": {
     "Hickskun": 45,
-    "theduckonquack5": 12
+    "theduckonquack5": 16
   },
   "source_repository": "https://github.com/wallis333/Cobblia-Resource-Pack",
   "credit_note": "Skins by theduckonquack5 and Hickskun. Recolored variants also credit the original artist.",
@@ -242,6 +242,32 @@
       "profession": "Martial artist",
       "description": "Male - Adult - Martial artist",
       "preview": "previews/trainers/black_belt.png",
+      "preview_type": "Front and back rendering on the Alex model"
+    },
+    {
+      "filename": "boarder.png",
+      "path": "skins/resourcepack/cobblemon/trainers/boarder.png",
+      "name": "Boarder",
+      "group": "custom_cobblia",
+      "author": "theduckonquack5",
+      "width": 64,
+      "height": 64,
+      "model": "Alex (Humanoid Slim)",
+      "model_status": "standard_model",
+      "source_models": [
+        "cobblemon:alex.geo"
+      ],
+      "notes": "A yellow jacket with a burnt orange pocket, green snow pants and goggles on a cream hat.",
+      "source_path": "boarder_hgss_v2.png",
+      "source_sha256": "cb4b1ffec83536554a83aa897955d79e9b9f9af8a18573552310e34331a586fa",
+      "sha256": "cb4b1ffec83536554a83aa897955d79e9b9f9af8a18573552310e34331a586fa",
+      "url": "https://raw.githubusercontent.com/wallis333/Cobblia-EasyNPC-Repo/main/skins/resourcepack/cobblemon/trainers/boarder.png",
+      "guide_category": "Trainers",
+      "gender": "Male",
+      "age_label": "Adult",
+      "profession": "Boarder",
+      "description": "Male - Adult - Boarder",
+      "preview": "previews/trainers/boarder.png",
       "preview_type": "Front and back rendering on the Alex model"
     },
     {
@@ -1146,6 +1172,84 @@
       "profession": "Scientist",
       "description": "Male - Adult - Scientist",
       "preview": "previews/trainers/scientist_m.png",
+      "preview_type": "Front and back rendering on the Alex model"
+    },
+    {
+      "filename": "skier.png",
+      "path": "skins/resourcepack/cobblemon/trainers/skier.png",
+      "name": "Skier",
+      "group": "custom_cobblia",
+      "author": "theduckonquack5",
+      "width": 64,
+      "height": 64,
+      "model": "Alex (Humanoid Slim)",
+      "model_status": "standard_model",
+      "source_models": [
+        "cobblemon:alex.geo"
+      ],
+      "notes": "A pink ski suit with white stripes, a dark belt and a matching striped hat.",
+      "source_path": "skier_gsc_v2.png",
+      "source_sha256": "03724f0bbfe4546bfc2aef469a4116288e13ab5d800782ab33049419ca3f871e",
+      "sha256": "03724f0bbfe4546bfc2aef469a4116288e13ab5d800782ab33049419ca3f871e",
+      "url": "https://raw.githubusercontent.com/wallis333/Cobblia-EasyNPC-Repo/main/skins/resourcepack/cobblemon/trainers/skier.png",
+      "guide_category": "Trainers",
+      "gender": "Female",
+      "age_label": "Adult",
+      "profession": "Skier",
+      "description": "Female - Adult - Skier",
+      "preview": "previews/trainers/skier.png",
+      "preview_type": "Front and back rendering on the Alex model"
+    },
+    {
+      "filename": "sno_park_m.png",
+      "path": "skins/resourcepack/cobblemon/trainers/sno_park_m.png",
+      "name": "Sno Park Boy",
+      "group": "custom_cobblia",
+      "author": "theduckonquack5",
+      "width": 64,
+      "height": 64,
+      "model": "Alex (Humanoid Slim)",
+      "model_status": "standard_model",
+      "source_models": [
+        "cobblemon:alex.geo"
+      ],
+      "notes": "A white vest over a brown snowsuit, a folded teal scarf and a hat with earflaps.",
+      "source_path": "sno_park_boy_v3.png",
+      "source_sha256": "409fe153d08594694620411b4c872b6413ff10a214e4e79cb4be951e70673759",
+      "sha256": "409fe153d08594694620411b4c872b6413ff10a214e4e79cb4be951e70673759",
+      "url": "https://raw.githubusercontent.com/wallis333/Cobblia-EasyNPC-Repo/main/skins/resourcepack/cobblemon/trainers/sno_park_m.png",
+      "guide_category": "Trainers",
+      "gender": "Male",
+      "age_label": "Young",
+      "profession": "Sno Park trainer",
+      "description": "Male - Young - Sno Park trainer",
+      "preview": "previews/trainers/sno_park_m.png",
+      "preview_type": "Front and back rendering on the Alex model"
+    },
+    {
+      "filename": "sno_park_f.png",
+      "path": "skins/resourcepack/cobblemon/trainers/sno_park_f.png",
+      "name": "Sno Park Girl",
+      "group": "custom_cobblia",
+      "author": "theduckonquack5",
+      "width": 64,
+      "height": 64,
+      "model": "Alex (Humanoid Slim)",
+      "model_status": "standard_model",
+      "source_models": [
+        "cobblemon:alex.geo"
+      ],
+      "notes": "A white hooded coat with teal trim, a long scarf and a brown braid.",
+      "source_path": "sno_park_girl_v2.png",
+      "source_sha256": "da6e40b3645571b71ec8a41a5eaa358eb6325b1c8be60fb4cb604b0d94e193a9",
+      "sha256": "da6e40b3645571b71ec8a41a5eaa358eb6325b1c8be60fb4cb604b0d94e193a9",
+      "url": "https://raw.githubusercontent.com/wallis333/Cobblia-EasyNPC-Repo/main/skins/resourcepack/cobblemon/trainers/sno_park_f.png",
+      "guide_category": "Trainers",
+      "gender": "Female",
+      "age_label": "Young",
+      "profession": "Sno Park trainer",
+      "description": "Female - Young - Sno Park trainer",
+      "preview": "previews/trainers/sno_park_f.png",
       "preview_type": "Front and back rendering on the Alex model"
     },
     {
